@@ -1,8 +1,8 @@
 {
-  "latestVersion": "0.2.0",
+  "latestVersion": "0.2.1",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. 设置面板（画质三档/帧率/音量/中英双语/诊断日志）\n2. 存档 .bak 容灾回滚与崩溃日志落盘\n3. 支持应用内下载 APK 并自动唤起系统安装器",
-  "changelogEn": "1. Settings panel (3-tier quality, FPS, SFX, Zh/En, crash logs)\n2. Save .bak recovery and crash logging\n3. In-app Android APK downloader & installer",
+  "changelogZh": "[自动更新实测] 模拟推送 v0.2.1 测试包：\\n点击「立即更新」后将在应用内实时下载 APK、校验 SHA-256 并自动唤起系统安装器！",
+  "changelogEn": "[Live Update Test] Simulated v0.2.1 release: streaming APK download + SHA-256 verify + system installer.",
   "androidUrl": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.0/BlockProject-v0.2.0.apk",
   "androidSha256": "3ed0fee14893d1dbf129c56a2f6bff6c6d3fd22f5d1d6288414478aaa664ae9a",
   "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/tag/v0.2.0",
