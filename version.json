@@ -1,10 +1,10 @@
 {
-  "latestVersion": "0.2.0.001",
+  "latestVersion": "0.2.0.002",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. 升级四段版本号 0.2.0.001 与应用内自动更新链路\n2. 新增单击棋盘放置物抬起（浮层旋转/放下/回归按钮）\n3. 支持棋盘双指缩放平移、基地无框全屏棋盘与右侧可折叠卡牌矩阵",
-  "changelogEn": "1. 4-part versioning (0.2.0.001) & one-click auto-update pipeline\n2. Tap placed blocks to lift with Rotate/Place/Return overlay\n3. Two-finger board pinch zoom, unwrapped base board & collapsible card drawer",
-  "androidUrl": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.0.001/BlockProject-v0.2.0.001.apk",
-  "androidSha256": "eb27f430b03dd1a8edbe59fdc38bff58d27a680d8981a89a4f9a9e66948f29db",
-  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/tag/v0.2.0.001",
-  "publishedAt": "2026-12-08T08:57:51Z"
+  "changelogZh": "1. 游戏中文名更新为「英雄弹珠」\n2. 棋盘初始视角改为倾 45° 立体视角\n3. 关闭战斗中调整放置物，进入战斗房间即可直接发射弹珠",
+  "changelogEn": "1. Updated Chinese title to 英雄弹珠 (Hero-Beads)\n2. Default board camera set to tilted 45-deg isometric view\n3. Locked board blocks during battle so launch is ready immediately",
+  "androidUrl": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.0.002/HeroBeads-v0.2.0.002.apk",
+  "androidSha256": "aa470f7951ac035fc0cf2bf76091c9f704579951d66dfb3f8cb35df18d0cd660",
+  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/tag/v0.2.0.002",
+  "publishedAt": "2026-12-08T09:10:43Z"
 }
