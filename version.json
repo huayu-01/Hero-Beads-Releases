@@ -1,10 +1,10 @@
 {
-  "latestVersion": "0.2.0.002",
+  "latestVersion": "0.2.0.003",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. 游戏中文名更新为「英雄弹珠」\n2. 棋盘初始视角改为倾 45° 立体视角\n3. 关闭战斗中调整放置物，进入战斗房间即可直接发射弹珠",
-  "changelogEn": "1. Updated Chinese title to 英雄弹珠 (Hero-Beads)\n2. Default board camera set to tilted 45-deg isometric view\n3. Locked board blocks during battle so launch is ready immediately",
-  "androidUrl": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.0.002/HeroBeads-v0.2.0.002.apk",
-  "androidSha256": "aa470f7951ac035fc0cf2bf76091c9f704579951d66dfb3f8cb35df18d0cd660",
-  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/tag/v0.2.0.002",
-  "publishedAt": "2026-12-08T09:10:43Z"
+  "changelogZh": "1. 修复手机端弹珠碎屑不可见问题（改用动态合批 DrawMesh 规避移动端 Instancing 变体剥离）\n2. 修复撤离/回基地后已破碎或受损放置物未复原的问题\n3. 移除兵牌长按出售（保留信息框出售），改为长按立刻隐藏UI并拉出对应放置物上盘\n4. 基地资源页的装备/商店/升级页签全部升级为统一卡牌矩阵",
+  "changelogEn": "1. Fixed invisible debris on Android (switched to dynamic batched DrawMesh)\n2. Restored broken/damaged board blocks upon returning to Base\n3. Replaced long-press sell with long-press hide-UI & pull-out block onto board\n4. Cardified Equip, Shop, and Upgrade tabs in the Base resource drawer",
+  "androidUrl": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.0.003/HeroBeads-v0.2.0.003.apk",
+  "androidSha256": "da9cb843b1aefe391f4f208ef101609d45769b94773f66f808df82af37b553ca",
+  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/tag/v0.2.0.003",
+  "publishedAt": "2026-12-09T03:41:11Z"
 }
