@@ -1,10 +1,10 @@
 {
-  "latestVersion": "0.2.0.004",
+  "latestVersion": "0.2.1.001",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. 内容重构 v2：矿物采集 + 波次商店 + 5 级稀有度/招募许可 + 保险箱 + 采集辅助装备\n2. 自动更新支持 Gitee / GitHub 双源按网络自动切换与回退",
-  "changelogEn": "1. Content refactor v2: mineral mining, wave shop, 5-tier rarity/permit, safebox, mining assist gear\n2. Auto-update now picks Gitee/GitHub by network with automatic fallback",
-  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.0.004/HeroBeads-v0.2.0.004-win64.zip",
-  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.2.0.004/HeroBeads-v0.2.0.004-win64.zip",
-  "win64Sha256": "07b24987d38ed065e5d6cf11906b6efc45e5d799c16a4ffad5c41c4b6cf99281",
-  "publishedAt": "2026-12-18T08:23:25Z"
+  "changelogZh": "1. 基地 D3 全面改版：8 列背包、专属许可证书栏与 5×5 权重、随机库存商店、拖动 50% 回收、羊皮纸悬停卡与 PrimeTween 交互动效\n2. 全像素美术与帧动画：Fusion Pixel 12px 字体、Pixel UI 皮肤、致谢页、22 角色×6 动作帧动画与 18 套技能/投掷物特效\n3. 战斗升级：10×6 加密六边形格子寻路、8 状态战斗 AI 与 30 个进阶技能、4 类远程投掷物、等级星与护盾/眩晕/狂暴 HUD、无按钮自动发射器\n4. 架构优化与修复：三阶段架构重构与矿物预制体化、修复敌人移动朝向（重甲魔像/影犬与跨行转向）、补齐局内波次商店购买失败红闪与音效",
+  "changelogEn": "1. D3 Base overhaul: 8-col inventory, dedicated permit slot & 5x5 rarity weights, rotating shop stock, drag-to-recycle (50%), parchment hover cards & PrimeTween motion\n2. Pixel UI & animations: Fusion Pixel 12px font, Pixel UI Fantasy skin, Credits panel, 22x6 character frame animations & 18 skill/projectile FX\n3. Combat upgrades: 10x6 hex grid pathfinding, 8-state BattleAI with 30 extra skills, 4 projectile types, star/shield/stun/rage HUD, buttonless auto-launcher\n4. Arch & fixes: 3-phase refactor & MineralChunk prefab, fixed enemy movement facing (m2/m3 & hex row transitions), added in-room shop fail red flash & SFX",
+  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.1.001/HeroBeads-v0.2.1.001-win64.zip",
+  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.2.1.001/HeroBeads-v0.2.1.001-win64.zip",
+  "win64Sha256": "a0a9efcbe18283a13587207d98505d5bd34fe9ba14a3b9247b50653e867e7bd4",
+  "publishedAt": "2026-12-20T08:59:02Z"
 }
