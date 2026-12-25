@@ -1,10 +1,10 @@
 {
-  "latestVersion": "0.2.1.001",
+  "latestVersion": "0.2.2.001",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. 基地 D3 全面改版：8 列背包、专属许可证书栏与 5×5 权重、随机库存商店、拖动 50% 回收、羊皮纸悬停卡与 PrimeTween 交互动效\n2. 全像素美术与帧动画：Fusion Pixel 12px 字体、Pixel UI 皮肤、致谢页、22 角色×6 动作帧动画与 18 套技能/投掷物特效\n3. 战斗升级：10×6 加密六边形格子寻路、8 状态战斗 AI 与 30 个进阶技能、4 类远程投掷物、等级星与护盾/眩晕/狂暴 HUD、无按钮自动发射器\n4. 架构优化与修复：三阶段架构重构与矿物预制体化、修复敌人移动朝向（重甲魔像/影犬与跨行转向）、补齐局内波次商店购买失败红闪与音效",
-  "changelogEn": "1. D3 Base overhaul: 8-col inventory, dedicated permit slot & 5x5 rarity weights, rotating shop stock, drag-to-recycle (50%), parchment hover cards & PrimeTween motion\n2. Pixel UI & animations: Fusion Pixel 12px font, Pixel UI Fantasy skin, Credits panel, 22x6 character frame animations & 18 skill/projectile FX\n3. Combat upgrades: 10x6 hex grid pathfinding, 8-state BattleAI with 30 extra skills, 4 projectile types, star/shield/stun/rage HUD, buttonless auto-launcher\n4. Arch & fixes: 3-phase refactor & MineralChunk prefab, fixed enemy movement facing (m2/m3 & hex row transitions), added in-room shop fail red flash & SFX",
-  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.1.001/HeroBeads-v0.2.1.001-win64.zip",
-  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.2.1.001/HeroBeads-v0.2.1.001-win64.zip",
-  "win64Sha256": "a0a9efcbe18283a13587207d98505d5bd34fe9ba14a3b9247b50653e867e7bd4",
-  "publishedAt": "2026-12-20T09:02:04Z"
+  "changelogZh": "1. 重构基地与背包为类塔科夫网格容器体系（10x8仓库、5类装备槽、动态背包、随身保险箱、局内房间地面战利品与战备换装）\n2. 商店升级为真实占格道具陈列架：支持单次购入堆叠、单击弹起缩小沿贝塞尔弧线飞向仓库、长按直接拖入背包或装备槽购买\n3. 拖拽全面升级为 1:1 真实比例实物浮层，支持 1..N 多物智能互换与拖拽中按 R/单击右键实时旋转\n4. 重做暗金黑曜石物品详情面板（自动避让防遮挡），修复突击与击退单位及技能朝向",
+  "changelogEn": "1. Overhauled Base & Inventory into a Tarkov-style 2D grid container system (warehouse, 5 typed equip slots, dynamic backpacks, safebox, room ground loot)\n2. Upgraded Shop into real-proportion item shelves with bundle buy quantities, Bezier click-to-warehouse fly animation, and long-press drag-to-buy\n3. Upgraded dragging to 1:1 true-scale ghost with 1..N multi-item smart swap and live R / right-click rotation\n4. Redesigned item hover detail panel with smart non-occluding positioning and unified combat facing",
+  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.2.001/HeroBeads-v0.2.2.001-win64.zip",
+  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.2.2.001/HeroBeads-v0.2.2.001-win64.zip",
+  "win64Sha256": "3ffca15c011d02a3d955d827dc7d0362bc00e22280b663ad46b5377ffe141aca",
+  "publishedAt": "2026-12-25T09:59:30Z"
 }
