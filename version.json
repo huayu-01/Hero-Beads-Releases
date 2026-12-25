@@ -1,10 +1,10 @@
 {
-  "latestVersion": "0.2.2.001",
+  "latestVersion": "0.2.2.002",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. 重构基地与背包为类塔科夫网格容器体系（10x8仓库、5类装备槽、动态背包、随身保险箱、局内房间地面战利品与战备换装）\n2. 商店升级为真实占格道具陈列架：支持单次购入堆叠、单击弹起缩小沿贝塞尔弧线飞向仓库、长按直接拖入背包或装备槽购买\n3. 拖拽全面升级为 1:1 真实比例实物浮层，支持 1..N 多物智能互换与拖拽中按 R/单击右键实时旋转\n4. 重做暗金黑曜石物品详情面板（自动避让防遮挡），修复突击与击退单位及技能朝向",
-  "changelogEn": "1. Overhauled Base & Inventory into a Tarkov-style 2D grid container system (warehouse, 5 typed equip slots, dynamic backpacks, safebox, room ground loot)\n2. Upgraded Shop into real-proportion item shelves with bundle buy quantities, Bezier click-to-warehouse fly animation, and long-press drag-to-buy\n3. Upgraded dragging to 1:1 true-scale ghost with 1..N multi-item smart swap and live R / right-click rotation\n4. Redesigned item hover detail panel with smart non-occluding positioning and unified combat facing",
-  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.2.001/HeroBeads-v0.2.2.001-win64.zip",
-  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.2.2.001/HeroBeads-v0.2.2.001-win64.zip",
-  "win64Sha256": "3ffca15c011d02a3d955d827dc7d0362bc00e22280b663ad46b5377ffe141aca",
-  "publishedAt": "2026-12-25T09:59:30Z"
+  "changelogZh": "1. 新增 Win64 客户端应用内自更新：发现新版本点击「立即更新」后自动在游戏内流式下载（国内优先 Gitee，失败自动切 GitHub）、校验 SHA-256、安全覆盖重装并自动重启新版\n2. 支持中文与空格安装路径，仅覆盖发布包内文件不误删玩家同目录个人文件；只读目录自动回退浏览器下载\n3. 启动页更新弹窗新增翡翠绿下载进度条与实时源/容量提示，下载期间自动防误点",
+  "changelogEn": "1. Added Win64 in-app self-updater: streams updates from Gitee/GitHub with automatic fallback, verifies SHA-256, safely applies files, and relaunches automatically\n2. Supports CJK/space install paths without deleting unrelated user files; falls back to browser download for read-only directories\n3. Added inline progress bar and live download speed/size status to the StartScreen update modal",
+  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.2.002/HeroBeads-v0.2.2.002-win64.zip",
+  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.2.2.002/HeroBeads-v0.2.2.002-win64.zip",
+  "win64Sha256": "b9c536b8109a587951ea4faecd4ad7b4bbfdef24c3d7f00ddb0479c29070c4d9",
+  "publishedAt": "2026-12-25T10:43:32Z"
 }
