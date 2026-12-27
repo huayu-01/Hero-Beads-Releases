@@ -1,10 +1,10 @@
 {
-  "latestVersion": "0.3.0.000",
+  "latestVersion": "0.2.2.002",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. v3 单英雄赋能核心重构：基地副本入口新增 3 名可单局雇佣英雄（灰烬游侠免费兜底 / 铁壁统领 / 雷火秘术师），未进首房返回全额退费\n2. 赋能棋盘与并行技能库：战场拆分为左 5×3 士兵赋能台与右 5×6 单英雄作战区；买兵直入赋能台并跨房保留、3 同直合升星（3★ 封顶，新增 12 个 3★ 技能），英雄并行自动施放全部赋能技能\n3. 弹珠掉箱与黑雾逐格搜刮：碎矿概率掉落箱子至左盘底部待开箱栏（不挡弹珠、跨波保留），整备/清房可点开黑雾逐格扫描并拖拽或一键拾取入包\n4. 阶段性撤离与路线图预览：新增阶段性撤离点与终极撤离出口、房间怪物与掉箱率悬停预览卡、无倒计时清房整理与撤离余金 1:10 折算基地币",
-  "changelogEn": "1. v3 Hero Empowerment Refactor: Added 3 single-run hireable heroes at Base Dungeon Entry (free default + paid mercenaries with full refund before entering room 1)\n2. Empower Dais & Parallel Skill Library: Split battlefield into left 5x3 soldier empower dais and right 5x6 solo hero combat zone; direct 3-of-a-kind merge up to 3-star (12 new 3-star skills) with cross-room persistence and parallel auto-casting\n3. Marble Crate Drops & Fog-of-War Search: Breaking minerals drops crates into a bottom tray; click in Prep/RoomClear for cell-by-cell black-fog scanning and Tarkov-style looting\n4. Staged Extraction & Map Preview: Added staged & final extraction nodes, hover room preview cards, timer-free RoomClear staging, and 1:10 leftover run-gold to base-coin extraction exchange",
-  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.3.0.000/HeroBeads-v0.3.0.000-win64.zip",
-  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.3.0.000/HeroBeads-v0.3.0.000-win64.zip",
-  "win64Sha256": "4ab4cec6e9bba536eaf7d0b2866f21badd7a93aa6b8726af7984e0a7f79b118f",
-  "publishedAt": "2026-12-27T03:48:45Z"
+  "changelogZh": "1. 新增 Win64 客户端应用内自更新：发现新版本点击「立即更新」后自动在游戏内流式下载（国内优先 Gitee，失败自动切 GitHub）、校验 SHA-256、安全覆盖重装并自动重启新版\n2. 支持中文与空格安装路径，仅覆盖发布包内文件不误删玩家同目录个人文件；只读目录自动回退浏览器下载\n3. 启动页更新弹窗新增翡翠绿下载进度条与实时源/容量提示，下载期间自动防误点",
+  "changelogEn": "1. Added Win64 in-app self-updater: streams updates from Gitee/GitHub with automatic fallback, verifies SHA-256, safely applies files, and relaunches automatically\n2. Supports CJK/space install paths without deleting unrelated user files; falls back to browser download for read-only directories\n3. Added inline progress bar and live download speed/size status to the StartScreen update modal",
+  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.2.002/HeroBeads-v0.2.2.002-win64.zip",
+  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.2.2.002/HeroBeads-v0.2.2.002-win64.zip",
+  "win64Sha256": "b9c536b8109a587951ea4faecd4ad7b4bbfdef24c3d7f00ddb0479c29070c4d9",
+  "publishedAt": "2026-12-25T10:43:32Z"
 }
