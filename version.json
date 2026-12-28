@@ -1,10 +1,10 @@
 {
-  "latestVersion": "0.2.2.002",
+  "latestVersion": "0.3.0.001",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. 新增 Win64 客户端应用内自更新：发现新版本点击「立即更新」后自动在游戏内流式下载（国内优先 Gitee，失败自动切 GitHub）、校验 SHA-256、安全覆盖重装并自动重启新版\n2. 支持中文与空格安装路径，仅覆盖发布包内文件不误删玩家同目录个人文件；只读目录自动回退浏览器下载\n3. 启动页更新弹窗新增翡翠绿下载进度条与实时源/容量提示，下载期间自动防误点",
-  "changelogEn": "1. Added Win64 in-app self-updater: streams updates from Gitee/GitHub with automatic fallback, verifies SHA-256, safely applies files, and relaunches automatically\n2. Supports CJK/space install paths without deleting unrelated user files; falls back to browser download for read-only directories\n3. Added inline progress bar and live download speed/size status to the StartScreen update modal",
-  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.2.2.002/HeroBeads-v0.2.2.002-win64.zip",
-  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.2.2.002/HeroBeads-v0.2.2.002-win64.zip",
-  "win64Sha256": "b9c536b8109a587951ea4faecd4ad7b4bbfdef24c3d7f00ddb0479c29070c4d9",
-  "publishedAt": "2026-12-25T10:43:32Z"
+  "changelogZh": "1. v3 单英雄赋能与战棋焕新：3 名可单局雇佣英雄（默认英雄换装高清 OldLady 动画），全盘镂空六边形（4×3 青蓝士兵区 + 6×5 暖金英雄自由换位区），技能触发同帧并发放大跳动与发光高亮\n2. 高精角色与 pixelfx 像素特效：全 22 士兵/敌人换装高清无撞脸像素素材，接入 pixelfx（MIT）13 条战斗/召唤/开箱像素特效条带并补齐致谢署名\n3. 像素宝石矿物与双粉碎表现：自研 URP 像素宝石着色器与 4 款多面体晶体矿物，新增「逐渐粉碎」逐块切削与「完全粉碎」蓄能爆裂双交互模式\n4. 外围实体箱子与三角洲风搜箱：弹珠棋盘外围落箱边廊 + 尾迹抛物线弹性实体箱子与描边光晕；5 款固定暂存箱（3×3~5×6）、稀有度分段搜索时长、整物迷雾无进度条体验，弹珠时间红禁图标提示并修复粒子报错\n5. 基地精简交互与经济修正：商店矩阵由大至小无缝紧排、拖动至顶部「商店」变形「回收 +n」出售、装备页下方三整理按钮悬停 4 模式排序、精简悬停卡与三排视觉化副本入口（顶部按钮直进）、隐藏常驻菜单按钮（保留 Esc）、撤离余金修正为 10:1（10 局金 = 1 基地币）",
+  "changelogEn": "1. v3 Single-Hero Empowerment & Hex Grid: 3 hireable per-run heroes (default hero updated with HD OldLady animations), hollow hex board (4x3 cyan soldier zone + 6x5 warm gold hero zone), and synchronized skill trigger pop & glow feedback\n2. HD Sprites & pixelfx Pixel VFX: All 22 soldiers/enemies upgraded to unique HD pixel art; integrated 13 pixelfx (MIT) pixel VFX strips for combat/summon/loot with full license credits\n3. Pixel Gem Minerals & Dual Fracture Modes: Custom URP MineralGem shader and 4 polyhedral crystal mineral models supporting both GradualCarve (chipping) and FullShatter (charge-up burst)\n4. Perimeter Crate Drop & Fog Search: Added marble board perimeter crate corridor with parabolic bouncy entity crates and outlines; 5 fixed stash crate sizes (3x3-5x6), rarity-based search durations, fogged full-item reveal without progress bars, prohibited icon during marble time, and particle error fixes\n5. Streamlined Base UX & Economy Fix: Seamless descending shop matrix, drag-to-top recycle/sell tab, hover 4-mode sort buttons on gear page, concise hover cards, 3-row visual dungeon entry (top button direct enter), hidden persistent menu button (Esc preserved), and extraction gold conversion fixed to 10:1",
+  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.3.0.001/HeroBeads-v0.3.0.001-win64.zip",
+  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.3.0.001/HeroBeads-v0.3.0.001-win64.zip",
+  "win64Sha256": "ba6ffdba8be291e75720fa1c10a352e1dce7b8e37a3b62bd292f451dde22ed2b",
+  "publishedAt": "2026-12-28T12:18:56Z"
 }
