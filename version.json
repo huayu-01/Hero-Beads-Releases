@@ -1,10 +1,10 @@
 {
-  "latestVersion": "0.3.1",
+  "latestVersion": "0.3.2",
   "minSupportedVersion": "0.1.0",
-  "changelogZh": "1. 重做矿物晶体外观：新增七大晶系造型，同一块多格矿物无缝连体生长为一整座晶簇，不再有格缝割裂感\n2. 升级矿物三阶段粉碎手感：受击先从撞击点向外蔓延晶格裂痕，继续击打逐块剥落对应晶系真碎片，低耐久时整座矿体顺撞击方向炸碎\n3. 修复受击退回体素方格、掉落方块渣以及碎块过大/缺少地面小碎片的问题，新增满地晶系小碎片弹墙留存与弹珠碾扫清扫表现\n4. 矿物配置工作台同步支持七大晶系选择、三阶段阈值调整与多格连体实时预览",
-  "changelogEn": "1. Reworked mineral visuals with 7 crystal systems and seamless unified multi-cell cluster growth\n2. Added 3-stage directional fracture: localized crack spread on impact, habit-matched crystal chipping, and directional full shatter at low durability\n3. Fixed voxel-cube reversion, cube debris, and oversized fragments; added fine habit-matched crystal chips that bounce off board walls, settle on the floor, and clear as marbles roll over them\n4. Updated Mineral Studio preview with 7 crystal systems, 3-stage thresholds, and unified multi-cell layouts",
-  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.3.1/HeroBeads-v0.3.1-win64.zip",
-  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.3.1/HeroBeads-v0.3.1-win64.zip",
-  "win64Sha256": "28585d1e9e488f94ee635fca3408e481989bd74fe8d5364825177266039cf881",
-  "publishedAt": "2026-12-29T12:55:02Z"
+  "changelogZh": "1. 采矿玩法升级为竖直纯金矿井撞击锤模式：顶部发射银色撞击锤直线下砸，直接凿出碰撞区立体矿洞，无反弹、无原位重生，同局换房间完整保留矿洞与深度并无限向下延伸\n2. 纯金矿墙升级为高清高密 24K 锻金质感（默认关闭采集区像素渲染，右侧战斗区保留像素风），凿洞喷出体素小金砖并在蓝框边界对应位置弹出 +n 金币结算\n3. 基地商店发射器与升级台全面适配撞击锤词条与英雄护体减伤；暂缓下线局内掉箱与摸容器开箱流程\n4. 移除 F1 运行时调参面板；GM 面板新增「无限采集时间」与「采集像素渲染」实时开关",
+  "changelogEn": "1. Reworked mining into a vertical pure-gold shaft with a top-mounted silver impact hammer: straight-line strikes carve real voxel cavities directly (no bounce, no respawn), persisting depth across rooms with endless downward layers\n2. Upgraded ore visuals to high-density HD 24K hammered gold (mining pixelation off by default while keeping pixel art in combat); voxel gold nuggets burst out and settle with +n popups along the shaft borders\n3. Migrated shop launcher gear and base upgrades to impact hammer stats and hero damage reduction; temporarily disabled in-room crate drops and container search\n4. Removed the F1 runtime tuning panel; added live Infinite Mining Time and Mining Pixelation toggles to the GM panel",
+  "win64Url": "https://github.com/huayu-01/Hero-Beads-Releases/releases/download/v0.3.2/HeroBeads-v0.3.2-win64.zip",
+  "giteeWin64Url": "https://gitee.com/kuweidehuayu/bead-heroes/releases/download/v0.3.2/HeroBeads-v0.3.2-win64.zip",
+  "win64Sha256": "e43a02b92725d8af05f931736799a548173ab227608b706ae33d492e5203c5ba",
+  "publishedAt": "2026-12-30T15:06:18Z"
 }
